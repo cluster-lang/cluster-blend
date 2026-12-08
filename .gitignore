@@ -1,8 +1,40 @@
+# Compiler, build, cache, and diagnostic artifacts
 .cl_cache/
-.vscode/
-dist/
+.zk_cache/
+.convert_cache/
+.ir_migration/
+CONVERT_REPORT.md
+target/
 build/
+dist/
+*.o
+*.a
+*.so
+*.ll
+*.s
 *.out
 *.tmp
+*.bak
+*.swp
 *.log
+
+# Generated CAD exports, renders, and test meshes
+*.stl
+*.obj
+*.glb
+*.gltf
+*.step
+*.3mf
+*.png
+*.svg
+*.sculta
+
+# Binaries other than the release CLI binary
+bin/*
+!bin/cluster-blend
+
+# Editor and OS files
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db

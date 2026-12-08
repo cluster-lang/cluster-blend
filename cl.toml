@@ -1,5 +1,5 @@
 [package]
-name = "forma"
+name = "cluster-blend"
 version = "0.4.6-cluster"
 license = "GPL-3.0-or-later"
 entry = "src/main.cl"
