@@ -1,0 +1,8 @@
+.cl_cache/
+.vscode/
+dist/
+build/
+*.out
+*.tmp
+*.log
+.DS_Store

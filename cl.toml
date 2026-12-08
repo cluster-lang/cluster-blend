@@ -1,0 +1,16 @@
+[package]
+name = "forma"
+version = "0.4.6-cluster"
+license = "GPL-3.0-or-later"
+entry = "src/main.cl"
+lib = "src/forma.cl"
+upstream = "https://github.com/wrong-nebula/forma"
+
+[dependencies]
+fmath = "std/fmath"
+json = "std/json"
+compress = "std/compress"
+http = "std/http"
+net = "std/net"
+fs = "std/fs"
+sys = "std/sys"
