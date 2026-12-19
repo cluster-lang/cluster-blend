@@ -27,3 +27,4 @@ cl build tests/test_forma.cl -o /tmp/test_forma.out && /tmp/test_forma.out
 ```
 
 Licensed under `GPL-3.0-or-later` matching upstream `wrong-nebula/forma`.
+
